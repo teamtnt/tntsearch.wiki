@@ -1,5 +1,3 @@
-# Fuzzy Match
-
 According to wikipedia fuzzy matching is a technique used in computer-assisted translation as a special case of record linkage. It works with matches that may be less than 100% perfect when finding correspondences between segments of a text and entries in a database of previous translations.
 
 TNTSearch provides helper functions to achieve this functionality. If you're familiar with Sublime Text editor
