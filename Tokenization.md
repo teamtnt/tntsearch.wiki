@@ -1,0 +1,1 @@
+Tokenization (lexical or morphological analysis) is the process of breaking up a stream of text into words, phrases, names, or other meaningful elements called tokens. The list of tokens can then be used in indices for search, text mining, NLP, etc.
